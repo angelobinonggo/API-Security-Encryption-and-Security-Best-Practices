@@ -1,0 +1,102 @@
+[2026-05-07 02:05:34] [INFO] [payments.security] New user registered: 'argon_user' (id=1).
+[2026-05-07 02:05:34] [INFO] [payments.security] Setting card number for user 'pan_test_user' – storing as **** **** **** 1111
+[2026-05-07 02:05:34] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:05:34] [INFO] [payments.security] PaymentProfile created for user 'pan_test_user'.
+[2026-05-07 02:05:34] [INFO] [payments.security] [SECURITY] event=payment_created | user=pan_test_user | ip=127.0.0.1 | detail=PaymentProfile created.
+[2026-05-07 02:05:34] [INFO] [payments.security] Setting card number for user 'testuser' – storing as **** **** **** 1111
+[2026-05-07 02:05:34] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:05:34] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:05:34] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:05:34] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:05:34] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:05:34] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:05:34] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 192.168.1.100.
+[2026-05-07 02:05:34] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=192.168.1.100 | detail=Failed login attempt.
+[2026-05-07 02:05:34] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 192.168.1.100.
+[2026-05-07 02:05:34] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=192.168.1.100 | detail=Failed login attempt.
+[2026-05-07 02:05:34] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 192.168.1.100.
+[2026-05-07 02:05:34] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=192.168.1.100 | detail=Failed login attempt.
+[2026-05-07 02:05:34] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 192.168.1.100.
+[2026-05-07 02:05:34] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=192.168.1.100 | detail=Failed login attempt.
+[2026-05-07 02:05:34] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 192.168.1.100.
+[2026-05-07 02:05:34] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=192.168.1.100 | detail=Failed login attempt.
+[2026-05-07 02:05:34] [WARNING] [payments.security] Multiple failed login attempts detected for user 'loguser' from IP 127.0.0.1.
+[2026-05-07 02:05:34] [WARNING] [payments.security] [SECURITY] event=login_failed | user=loguser | ip=127.0.0.1 | detail=Failed login attempt.
+[2026-05-07 02:05:34] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:05:34] [ERROR] [payments.security] Decryption error encountered (user=anonymous, ip=127.0.0.1).
+[2026-05-07 02:05:34] [WARNING] [payments.security] [SECURITY] event=decrypt_error | user=anonymous | ip=127.0.0.1 | detail=Invalid or tampered encrypted payload received.
+[2026-05-07 02:05:35] [INFO] [payments.security] [SECURITY] event=login_success | user=loguser | ip=127.0.0.1 | detail=Successful login.
+[2026-05-07 02:05:35] [WARNING] [payments.security] [SECURITY] event=unauthorized | user=anonymous | ip=127.0.0.1 | detail=Unauthorized access to /api/test/no-auth/.
+[2026-05-07 02:05:35] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:05:35] [ERROR] [payments.security] Decryption error encountered (user=anonymous, ip=127.0.0.1).
+[2026-05-07 02:05:35] [WARNING] [payments.security] [SECURITY] event=decrypt_error | user=anonymous | ip=127.0.0.1 | detail=Invalid or tampered encrypted payload received.
+[2026-05-07 02:05:35] [DEBUG] [payments.security] Field encrypted successfully (length=100).
+[2026-05-07 02:05:35] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:07:01] [INFO] [payments.security] New user registered: 'argon_user' (id=1).
+[2026-05-07 02:07:02] [INFO] [payments.security] Setting card number for user 'pan_test_user' – storing as **** **** **** 1111
+[2026-05-07 02:07:02] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:07:02] [INFO] [payments.security] PaymentProfile created for user 'pan_test_user'.
+[2026-05-07 02:07:02] [INFO] [payments.security] [SECURITY] event=payment_created | user=pan_test_user | ip=127.0.0.1 | detail=PaymentProfile created.
+[2026-05-07 02:07:02] [INFO] [payments.security] Setting card number for user 'testuser' – storing as **** **** **** 1111
+[2026-05-07 02:07:02] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:07:02] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:07:02] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:07:02] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:07:02] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:07:02] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:07:02] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:07:02] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:07:02] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:07:02] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:07:02] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:07:02] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:07:02] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:07:02] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:07:02] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:07:02] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:07:02] [WARNING] [payments.security] Multiple failed login attempts detected for user 'loguser' from IP 127.0.0.1.
+[2026-05-07 02:07:02] [WARNING] [payments.security] [SECURITY] event=login_failed | user=loguser | ip=127.0.0.1 | detail=Failed login attempt.
+[2026-05-07 02:07:02] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:07:02] [ERROR] [payments.security] Decryption error encountered (user=anonymous, ip=127.0.0.1).
+[2026-05-07 02:07:02] [WARNING] [payments.security] [SECURITY] event=decrypt_error | user=anonymous | ip=127.0.0.1 | detail=Invalid or tampered encrypted payload received.
+[2026-05-07 02:07:02] [INFO] [payments.security] [SECURITY] event=login_success | user=loguser | ip=127.0.0.1 | detail=Successful login.
+[2026-05-07 02:07:02] [WARNING] [payments.security] [SECURITY] event=unauthorized | user=anonymous | ip=127.0.0.1 | detail=Unauthorized access to /api/test/no-auth/.
+[2026-05-07 02:07:03] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:07:03] [ERROR] [payments.security] Decryption error encountered (user=anonymous, ip=11.22.33.44).
+[2026-05-07 02:07:03] [WARNING] [payments.security] [SECURITY] event=decrypt_error | user=anonymous | ip=11.22.33.44 | detail=Invalid or tampered encrypted payload received.
+[2026-05-07 02:07:03] [DEBUG] [payments.security] Field encrypted successfully (length=100).
+[2026-05-07 02:07:03] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:32:19] [INFO] [payments.security] New user registered: 'argon_user' (id=1).
+[2026-05-07 02:32:19] [INFO] [payments.security] Setting card number for user 'pan_test_user' – storing as **** **** **** 1111
+[2026-05-07 02:32:19] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:32:19] [INFO] [payments.security] PaymentProfile created for user 'pan_test_user'.
+[2026-05-07 02:32:19] [INFO] [payments.security] [SECURITY] event=payment_created | user=pan_test_user | ip=127.0.0.1 | detail=PaymentProfile created.
+[2026-05-07 02:32:19] [INFO] [payments.security] Setting card number for user 'testuser' – storing as **** **** **** 1111
+[2026-05-07 02:32:19] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:32:19] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:32:19] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:32:19] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:32:19] [DEBUG] [payments.security] Field encrypted successfully (length=120).
+[2026-05-07 02:32:19] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:32:19] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:32:19] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:32:19] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:32:19] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:32:20] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:32:20] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:32:20] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:32:20] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:32:20] [WARNING] [payments.security] Multiple failed login attempts detected for user 'ratelimit_user' from IP 10.20.30.40.
+[2026-05-07 02:32:20] [WARNING] [payments.security] [SECURITY] event=login_failed | user=ratelimit_user | ip=10.20.30.40 | detail=Failed login attempt.
+[2026-05-07 02:32:20] [WARNING] [payments.security] Multiple failed login attempts detected for user 'loguser' from IP 127.0.0.1.
+[2026-05-07 02:32:20] [WARNING] [payments.security] [SECURITY] event=login_failed | user=loguser | ip=127.0.0.1 | detail=Failed login attempt.
+[2026-05-07 02:32:20] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:32:20] [ERROR] [payments.security] Decryption error encountered (user=anonymous, ip=127.0.0.1).
+[2026-05-07 02:32:20] [WARNING] [payments.security] [SECURITY] event=decrypt_error | user=anonymous | ip=127.0.0.1 | detail=Invalid or tampered encrypted payload received.
+[2026-05-07 02:32:20] [INFO] [payments.security] [SECURITY] event=login_success | user=loguser | ip=127.0.0.1 | detail=Successful login.
+[2026-05-07 02:32:20] [WARNING] [payments.security] [SECURITY] event=unauthorized | user=anonymous | ip=127.0.0.1 | detail=Unauthorized access to /api/test/no-auth/.
+[2026-05-07 02:32:20] [ERROR] [payments.security] Decryption failed – invalid or tampered token detected.
+[2026-05-07 02:32:20] [ERROR] [payments.security] Decryption error encountered (user=anonymous, ip=11.22.33.44).
+[2026-05-07 02:32:20] [WARNING] [payments.security] [SECURITY] event=decrypt_error | user=anonymous | ip=11.22.33.44 | detail=Invalid or tampered encrypted payload received.
+[2026-05-07 02:32:20] [DEBUG] [payments.security] Field encrypted successfully (length=100).
+[2026-05-07 02:32:20] [DEBUG] [payments.security] Field encrypted successfully (length=120).
